@@ -1,101 +1,138 @@
-🌿 Ephemeral Equilibrium — Nature Inspired Website
+# Ephemeral Equilibrium
 
-A visually immersive nature & sustainability themed website built using modern web animation libraries.
-This project focuses on cinematic scrolling, smooth interactions, and eco-centric storytelling to deliver a premium user experience.
+<div align="center">
 
-✨ Project Overview
+**A nature-inspired, animation-driven website for a greener future**
 
-Ephemeral Equilibrium is a creative frontend project that blends nature, sustainability, and motion design.
-The website uses smooth scrolling, magnetic interactions, animated typography, and immersive visuals to communicate an environmental message.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://gsap.com/)
 
-The goal of this project is to explore:
+</div>
 
-Advanced frontend animations
-Scroll-based storytelling
-Nature-inspired UI/UX
+<div align="center">
+  <img src="./public/assets/images/website%20design.png" alt="Ephemeral Equilibrium website preview" width="100%">
+</div>
 
+---
 
-🖼️ Live Experience
-👉 Best viewed on desktop for full animation experience
+## About the Project
 
-🛠️ Technologies Used
-This project is built using a combination of modern animation and rendering libraries:
+**Ephemeral Equilibrium** is a cinematic front-end experience that combines nature, sustainability, and motion design. Smooth scrolling, animated typography, magnetic interactions, layered imagery, and a looping video work together to communicate a message of environmental responsibility.
 
-HTML5 – Semantic structure
-CSS3 – Styling and layout
-JavaScript (ES6) – Interactivity and logic
-GSAP – High-performance animations
-GSAP ScrollTrigger – Scroll-based animations
-Locomotive Scroll – Smooth scrolling experience
-Shery.js – Magnetic effects, text animations & smooth interactions
-Three.js – WebGL support for advanced visuals
-Remix Icons – Clean and modern icons
+> Best viewed on a desktop for the complete visual experience.
 
-🎥 Key Features
-🌱 Nature & Sustainability Themed Design
-🎢 Smooth scrolling using Locomotive Scroll
-🧲 Magnetic image interactions
-🖋️ Animated typography (Ephemeral Equilibrium)
-🎞️ Scroll-triggered transitions
-🎥 Background video section
-🖼️ Gallery-style visual sections
-📱 Modern UI layout
+## Features
 
+- 🌿 Nature and sustainability-focused storytelling
+- 🎢 Smooth page scrolling with Locomotive Scroll
+- ✨ GSAP-powered entrances and text animations
+- 🧲 Magnetic image interactions
+- 🖼️ WebGL-inspired Shery.js image effects
+- 🎥 Full-width autoplay background video
+- 🌊 Immersive gallery and packaging sections
+- 📐 Custom typography and responsive-ready layout
 
-🧠 Sections Breakdown
-Hero Section – Animated headings and imagery
-Motive Section – Text animations explaining sustainability goals
-Gallery Section – Nature visuals with motion effects
-Feature Highlight – Biodegradable packaging showcase
-Future Section – Looping video with call-to-action
+## Website Sections
 
-📁 Project Structure
-project/
-│
+| Section | Description |
+| --- | --- |
+| Hero | Animated navigation, sustainability introduction, and featured botanical imagery |
+| Motive | Large-format statement about eco-friendly choices and environmental responsibility |
+| Gallery | Nature imagery presented with the “Synergy” and “Harmony” themes |
+| Packaging | Highlight of sustainable and biodegradable packaging |
+| Future | Video-led call-to-action encouraging the viewer to join the movement |
+
+## Built With
+
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure and semantic content |
+| CSS3 | Layout, typography, custom properties, and visual styling |
+| JavaScript | Interactivity and animation setup |
+| GSAP | High-performance UI animations |
+| Locomotive Scroll | Smooth scrolling |
+| Shery.js | Image effects, mouse follower, magnet, and text animations |
+| Three.js | WebGL foundation for advanced visual effects |
+| Remix Icons | Interface iconography |
+
+## Project Structure
+
+```text
+.
 ├── index.html
 ├── style.css
 ├── script.js
-├── public/
-│   ├── assets/
-│   │   ├── images/
-│   │   └── videos/
+└── public/
+    └── assets/
+        ├── fonts/       # Nimbus Sans font files
+        ├── images/      # Nature imagery and website screenshot
+        └── videos/      # Background video
+```
 
+## Getting Started
 
-🚀 How to Run Locally
-Clone the repository
-git clone https://github.com/your-username/ephemeral-equilibrium.git
-Open index.html in your browser
-(Use Live Server for best results)
+### Prerequisites
 
-⚠️ Important Notes
+- A modern desktop browser
+- A local server is recommended for reliable asset loading
 
-This is a frontend-only project
-Optimized mainly for desktop devices
-Heavy animations may affect low-end devices
-Three.js is included for advanced effects and future scalability
+### Installation
 
-🎯 Learning Outcomes
+1. Clone the repository:
 
-Through this project, I explored:
-Advanced GSAP animation workflows
-Scroll-based UX patterns
-Integrating multiple animation libraries
-Creative storytelling using motion design
+   ```bash
+   git clone https://github.com/mandeepmalakar-tech/nature-animated-website.git
+   ```
 
-📌 Future Improvements
-Mobile responsiveness optimization
-Performance optimization for low-end devices
-Additional Three.js visual effects
-Accessibility improvements
+2. Enter the project directory:
 
-🤝 Acknowledgements
+   ```bash
+   cd nature-animated-website
+   ```
 
-Inspired by modern creative websites and animation-driven UI design.
-Special thanks to the open-source community behind GSAP, Three.js, and Shery.js.
+3. Open `index.html` directly, or start the project with **Live Server** in VS Code.
 
-👨‍💻 Author
+## Learning Outcomes
 
-Mandeep Malakar
+This project explores:
+
+- Scroll-based storytelling
+- GSAP animation workflows
+- Locomotive Scroll integration
+- Advanced Shery.js and Three.js effects
+- Nature-inspired visual hierarchy
+- Combining motion, typography, and environmental messaging
+
+## Roadmap
+
+- [ ] Improve mobile and tablet responsiveness
+- [ ] Optimize animation performance on low-end devices
+- [ ] Expand Three.js visual effects
+- [ ] Improve keyboard navigation and accessibility
+- [ ] Reduce external CDN dependencies
+
+## Known Considerations
+
+- The interface is currently optimized primarily for desktop screens.
+- Complex effects may require GPU acceleration or reduce performance on low-end devices.
+- The project is front-end only and does not include a backend.
+
+## Author
+
+**Mandeep Malakar**
+
 Full-Stack Developer | Creative Web Enthusiast
 
-⭐ If you like this project, consider giving it a star on GitHub!
+## Acknowledgements
+
+Inspired by modern creative websites and animation-driven interface design.
+
+Special thanks to the open-source communities behind [GSAP](https://gsap.com/), [Three.js](https://threejs.org/), [Locomotive Scroll](https://github.com/locomotivemtl/locomotive-scroll), and [Shery.js](https://github.com/aayushbharti/sheryjs).
+
+---
+
+<div align="center">
+  If you like this project, consider giving it a ⭐ on GitHub!
+</div>
