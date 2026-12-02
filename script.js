@@ -25,7 +25,6 @@ gsap.from(".anim2", {
 // Animating Images using THREE.JS
 Shery.imageEffect(".ephemeral img", {
   style: 2, //Select Style
-  preset: "./presets/wigglewobble.json",
   config: {
     resolutionXY: { value: 100 },
     distortion: { value: true },
@@ -112,7 +111,6 @@ Shery.imageEffect(".sustain .sustain-image-wrapper img", {
     noise_height: { value: 0.5, range: [0, 2] },
     noise_scale: { value: 10, range: [0, 100] },
   },
-  preset: "./presets/wigglewobble.json",
 });
 
 // Mouse follower

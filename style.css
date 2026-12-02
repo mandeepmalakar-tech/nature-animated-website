@@ -18,11 +18,11 @@ body {
 
 @font-face {
   font-family: "Nimbus-Sans-Regular";
-  src: url("/public/assets/fonts/NimbusSanL-Reg.otf");
+  src: url("./public/assets/fonts/NimbusSanL-Reg.otf");
 }
 @font-face {
   font-family: "Nimbus-Sans-Bold";
-  src: url("/public/assets/fonts/NimbusSanL-Bol.otf");
+  src: url("./public/assets/fonts/NimbusSanL-Bol.otf");
 }
 
 .main {
@@ -176,21 +176,21 @@ body {
         #onespan {
           width: 80px;
           height: 50px;
-          background-image: url("/public/assets/images/bluegirl.jpg");
+          background-image: url("./public/assets/images/bluegirl.jpg");
           background-size: cover;
           background-position: 0% 60%;
         }
         #twospan {
           width: 100px;
           height: 50px;
-          background-image: url("/public/assets/images/shaljam.jpg");
+          background-image: url("./public/assets/images/shaljam.jpg");
           background-size: cover;
           background-position: center;
         }
         #threespan {
           width: 70px;
           height: 50px;
-          background-image: url("/public/assets/images/grass.jpg");
+          background-image: url("./public/assets/images/grass.jpg");
           background-size: cover;
           background-position: center;
         }
